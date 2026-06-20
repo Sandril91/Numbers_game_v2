@@ -47,9 +47,9 @@ Sterowanie odbywa się przez wpisywanie numeru opcji i naciśnięcie **Enter**.
 ## Tryby gry
 
 - **Gra standardowa** – klasyczne „Zgadnij liczbę 1", z opcjonalnym trybem zakładu.
-- **Nowa gra plus** – co 6–8 strzałów ukryta liczba jest **przelosowywana**.
-  W tym trybie tryb zakładu jest niedostępny, a wpisy są **wyróżniane**
-  na liście Hall of Fame.
+- **Nowa gra plus** – ukryta liczba jest **przelosowywana** co stałą liczbę
+  strzałów zależną od poziomu (Łatwy: 6, Średni: 7, Trudny: 8). W tym trybie
+  tryb zakładu jest niedostępny, a wpisy są **wyróżniane** na liście Hall of Fame.
 
 ## Poziomy trudności
 

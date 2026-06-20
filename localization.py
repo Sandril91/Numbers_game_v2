@@ -16,7 +16,7 @@ _TEXTS = {
         # Wybór trybu gry
         "choose_game_title": "Wybierz tryb gry:",
         "mode_standard_opt": "1. Gra standardowa (Zgadnij liczbę 1)",
-        "mode_ngplus_opt": "2. Nowa gra plus (liczba przelosowuje się co 6-8 strzałów)",
+        "mode_ngplus_opt": "2. Nowa gra plus (liczba przelosowuje się co 6/7/8 strzałów wg poziomu)",
         "bet_unavailable_ngplus": "W Nowej grze plus tryb zakładu jest niedostępny.",
 
         # Wybór poziomu trudności
@@ -91,7 +91,7 @@ _TEXTS = {
         # Game mode selection
         "choose_game_title": "Choose game mode:",
         "mode_standard_opt": "1. Standard game (Guess the Number 1)",
-        "mode_ngplus_opt": "2. New game plus (number is reshuffled every 6-8 guesses)",
+        "mode_ngplus_opt": "2. New game plus (number is reshuffled every 6/7/8 guesses by difficulty)",
         "bet_unavailable_ngplus": "Bet mode is not available in New game plus.",
 
         # Difficulty selection

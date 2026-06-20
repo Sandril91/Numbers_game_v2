@@ -9,8 +9,12 @@ from score_entry import ScoreEntry
 
 # Roznica gracz-cel powyzej tej wartosci uznawana jest za "duza".
 _BIG_GAP = 20
-# Po ilu strzalach NG+ przelosowuje liczbe (wybierane losowo).
-_RESHUFFLE_INTERVALS = (6, 7, 8)
+# Po ilu strzalach NG+ przelosowuje liczbe - zaleznie od poziomu trudnosci.
+_RESHUFFLE_BY_DIFFICULTY = {
+    Difficulty.EASY: 6,
+    Difficulty.MEDIUM: 7,
+    Difficulty.HARD: 8,
+}
 
 
 class Game:
@@ -29,8 +33,10 @@ class Game:
 
         self.attempts = 0
         self.secret = self._draw_number()
+        # Stala czestotliwosc przelosowania zalezna od poziomu (6/7/8).
+        self._reshuffle_interval = _RESHUFFLE_BY_DIFFICULTY[difficulty]
         self._shots_left_to_reshuffle = (
-            random.choice(_RESHUFFLE_INTERVALS)
+            self._reshuffle_interval
             if game_mode == GameMode.NEW_GAME_PLUS else None
         )
 
@@ -61,7 +67,7 @@ class Game:
         self._shots_left_to_reshuffle -= 1
         if self._shots_left_to_reshuffle <= 0:
             self.secret = self._draw_number()
-            self._shots_left_to_reshuffle = random.choice(_RESHUFFLE_INTERVALS)
+            self._shots_left_to_reshuffle = self._reshuffle_interval
             print(self.loc.t("reshuffle"))
 
     def run(self) -> None:
